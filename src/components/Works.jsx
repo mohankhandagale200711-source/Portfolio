@@ -37,11 +37,11 @@ export default function Works() {
   ];
 
   return (
-    <section id="works" className="relative z-10 py-20 px-4 sm:px-8 max-w-7xl mx-auto w-full font-sans">
+    <section id="works" className="relative z-10 py-12 sm:py-20 px-4 sm:px-8 max-w-7xl mx-auto w-full font-sans">
       {/* Section Header */}
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-end mb-16">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 items-end mb-10 sm:mb-16">
         <div className="md:col-span-6">
-          <h2 className="text-6xl sm:text-8xl font-black font-syne text-stroke-teal uppercase tracking-tight">
+          <h2 className="text-5xl sm:text-8xl font-black font-syne text-stroke-teal uppercase tracking-tight">
             WORKS
           </h2>
         </div>
@@ -53,11 +53,11 @@ export default function Works() {
       </div>
 
       {/* 2 Column Project Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-5xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 items-stretch max-w-5xl mx-auto">
         {projects.map((project) => (
           <div
             key={project.id}
-            className={`${project.cardBg} rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-sm border border-[#0D4843]/10 hover:shadow-xl transition-all duration-500 group`}
+            className={`${project.cardBg} rounded-3xl p-5 sm:p-8 flex flex-col justify-between shadow-sm border border-[#0D4843]/10 hover:shadow-xl transition-all duration-500 group`}
           >
             <div className="space-y-4">
               <div className="overflow-hidden rounded-2xl bg-black/5 aspect-[4/3]">
@@ -77,7 +77,7 @@ export default function Works() {
               </div>
             </div>
 
-            <div className="mt-8 pt-4 border-t border-[#0D4843]/10 flex items-center justify-between">
+            <div className="mt-6 sm:mt-8 pt-4 border-t border-[#0D4843]/10 flex flex-wrap items-center justify-between gap-3">
               <button
                 onClick={() => setActiveModalProject(project)}
                 className="text-xs font-bold tracking-wider text-[#0D4843] uppercase hover:underline"
@@ -88,7 +88,7 @@ export default function Works() {
                 href={project.live}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2 bg-white text-[#0D4843] text-xs font-bold rounded-full shadow-sm hover:bg-[#0D4843] hover:text-white transition-all group-hover:translate-x-1"
+                className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 bg-white text-[#0D4843] text-xs font-bold rounded-full shadow-sm hover:bg-[#0D4843] hover:text-white transition-all group-hover:translate-x-1"
               >
                 LIVE DEMO ➔
               </a>
@@ -100,18 +100,18 @@ export default function Works() {
       {/* Project Detail Modal */}
       {activeModalProject && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-[#F4EFEA] rounded-3xl max-w-2xl w-full p-8 relative border border-[#0D4843]/20 shadow-2xl font-sans animate-in fade-in zoom-in duration-300">
+          <div className="bg-[#F4EFEA] rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-5 sm:p-8 relative border border-[#0D4843]/20 shadow-2xl font-sans animate-in fade-in zoom-in duration-300">
             <button
               onClick={() => setActiveModalProject(null)}
-              className="absolute top-6 right-6 w-10 h-10 rounded-full bg-[#0D4843] text-white flex items-center justify-center hover:scale-110 transition-transform font-bold"
+              className="absolute top-4 right-4 sm:top-6 sm:right-6 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#0D4843] text-white flex items-center justify-center hover:scale-110 transition-transform font-bold"
             >
               ✕
             </button>
 
-            <span className="text-xs font-bold tracking-widest text-[#0D4843]/70 uppercase">
+            <span className="text-[11px] sm:text-xs font-bold tracking-widest text-[#0D4843]/70 uppercase pr-10 block">
               {activeModalProject.category}
             </span>
-            <h3 className="text-2xl sm:text-3xl font-black font-syne text-[#0D4843] uppercase mt-1">
+            <h3 className="text-xl sm:text-3xl font-black font-syne text-[#0D4843] uppercase mt-1 pr-10">
               {activeModalProject.title}
             </h3>
 

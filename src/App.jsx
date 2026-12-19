@@ -45,7 +45,7 @@ export default function App() {
 
       {/* Main Page Layout Sections */}
       <Navbar />
-      <main className="relative z-10 space-y-12">
+      <main className="relative z-10 space-y-4 sm:space-y-12">
         <Hero />
         <Works />
         <Passionate />

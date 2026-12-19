@@ -23,35 +23,35 @@ export default function Passionate() {
   ];
 
   return (
-    <section id="passionate" className="relative z-10 py-24 px-4 sm:px-8 max-w-7xl mx-auto w-full font-sans">
+    <section id="passionate" className="relative z-10 py-12 sm:py-24 px-4 sm:px-8 max-w-7xl mx-auto w-full font-sans">
       {/* Title & Floating Thumbnail Header */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-16">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center mb-10 sm:mb-16">
         <div className="lg:col-span-8">
-          <h2 className="text-5xl sm:text-7xl lg:text-8xl font-black font-syne text-stroke-teal uppercase tracking-tight leading-[0.9]">
+          <h2 className="text-[1.95rem] sm:text-6xl md:text-7xl lg:text-8xl font-black font-syne text-stroke-teal uppercase tracking-tight leading-[0.95] sm:leading-[0.9]">
             PASSIONATE
           </h2>
-          <h2 className="text-5xl sm:text-7xl lg:text-8xl font-black font-syne text-[#0D4843] uppercase tracking-tight leading-[0.9] mt-1">
+          <h2 className="text-[1.95rem] sm:text-6xl md:text-7xl lg:text-8xl font-black font-syne text-[#0D4843] uppercase tracking-tight leading-[0.95] sm:leading-[0.9] mt-1">
             ABOUT DEVELOPMENT
           </h2>
         </div>
 
         {/* Top Right Photo Thumbnail + Storytelling Subtext */}
-        <div className="lg:col-span-4 flex items-center gap-4 bg-white/60 backdrop-blur-md p-4 rounded-3xl border border-[#0D4843]/10 shadow-sm">
+        <div className="lg:col-span-4 flex items-center gap-3 sm:gap-4 bg-white/60 backdrop-blur-md p-3.5 sm:p-4 rounded-3xl border border-[#0D4843]/10 shadow-sm">
           <img
             src={devWorkingImg}
             alt="Mohan coding"
-            className="w-20 h-20 rounded-2xl object-cover shadow-md flex-shrink-0"
+            className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover shadow-md flex-shrink-0"
           />
-          <p className="text-[11px] font-bold tracking-wider text-[#0D4843] uppercase leading-tight">
+          <p className="text-[10px] sm:text-[11px] font-bold tracking-wider text-[#0D4843] uppercase leading-tight">
             INNOVATION AND STORYTELLING INFUSED ABOUT CONCEPTIONS AND CREATING INTERACTIVE EXPERIENCES.
           </p>
         </div>
       </div>
 
       {/* Floating Cards Grid Layout */}
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-stretch">
         {/* Left Mint Work Experience Card */}
-        <div className="md:col-span-4 bg-[#CFE6DF] rounded-3xl p-8 flex flex-col justify-between border border-[#0D4843]/10 shadow-sm hover:shadow-md transition-shadow">
+        <div className="md:col-span-4 bg-[#CFE6DF] rounded-3xl p-6 sm:p-8 flex flex-col justify-between border border-[#0D4843]/10 shadow-sm hover:shadow-md transition-shadow">
           <div className="space-y-4">
             {/* Vector Badge */}
             <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-[#0D4843] shadow-sm">
@@ -74,7 +74,7 @@ export default function Passionate() {
         </div>
 
         {/* Center Navy Interactive Slider Card */}
-        <div className="md:col-span-5 bg-[#13233C] text-white rounded-3xl p-8 flex flex-col justify-between shadow-xl border border-white/10 relative overflow-hidden group">
+        <div className="md:col-span-5 bg-[#13233C] text-white rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xl border border-white/10 relative overflow-hidden group">
           <div className="relative z-10 space-y-6">
             <div className="flex items-center justify-between">
               <span className="text-[10px] font-bold tracking-widest text-emerald-400 uppercase">
@@ -120,7 +120,7 @@ export default function Passionate() {
         </div>
 
         {/* Right Minimalist Inspiration Card */}
-        <div className="md:col-span-3 bg-[#EBE4DA] rounded-3xl p-8 flex flex-col justify-between border border-[#0D4843]/10 shadow-sm">
+        <div className="md:col-span-3 bg-[#EBE4DA] rounded-3xl p-6 sm:p-8 flex flex-col justify-between border border-[#0D4843]/10 shadow-sm">
           <div className="space-y-4">
             <p className="text-xs font-semibold text-[#0D4843]/90 uppercase leading-relaxed tracking-wider">
               AN ADEPT OF SCANDINAVIAN CULTURE AND LIFESTYLE, HE DRAWS DAILY INSPIRATION FROM THEIR MINIMALIST PHILOSOPHY AND HAS DEVELOPED CLEAN INTERACTIVE DESIGNS.

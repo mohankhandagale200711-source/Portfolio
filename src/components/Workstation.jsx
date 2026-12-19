@@ -1,18 +1,18 @@
 export default function Workstation() {
   return (
-    <section id="workstation" className="relative z-10 py-24 px-4 sm:px-8 max-w-7xl mx-auto w-full font-sans">
+    <section id="workstation" className="relative z-10 py-12 sm:py-24 px-4 sm:px-8 max-w-7xl mx-auto w-full font-sans">
       {/* Background Giant Stacked Section Title */}
-      <div className="relative mb-8 text-left select-none">
-        <h2 className="text-6xl sm:text-8xl md:text-9xl lg:text-[10.5rem] font-black font-syne text-stroke-teal uppercase tracking-tight leading-[0.82]">
+      <div className="relative mb-6 sm:mb-8 text-left select-none">
+        <h2 className="text-[3.1rem] sm:text-8xl md:text-9xl lg:text-[10.5rem] font-black font-syne text-stroke-teal uppercase tracking-tight leading-[0.85] sm:leading-[0.82]">
           WORK
         </h2>
-        <h2 className="text-6xl sm:text-8xl md:text-9xl lg:text-[10.5rem] font-black font-syne text-[#0D4843] uppercase tracking-tight leading-[0.82] -mt-2 sm:-mt-6 lg:-mt-10">
+        <h2 className="text-[3.1rem] sm:text-8xl md:text-9xl lg:text-[10.5rem] font-black font-syne text-[#0D4843] uppercase tracking-tight leading-[0.85] sm:leading-[0.82] -mt-1.5 sm:-mt-6 lg:-mt-10">
           STATION
         </h2>
       </div>
 
       {/* Grid Layout of Gear Cards tailored to Polytechnic CSE Student */}
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch relative z-10">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-8 items-stretch relative z-10">
         {/* Card 1: Top Left Text - Academic CSE Intro */}
         <div className="md:col-span-4 bg-[#E8E1D7] rounded-3xl p-6 flex flex-col justify-between border border-[#0D4843]/10 shadow-sm">
           <div className="space-y-3">
@@ -43,7 +43,7 @@ export default function Workstation() {
                 <span className="w-3 h-3 rounded-full bg-emerald-500"></span>
                 <span className="w-3 h-3 rounded-full bg-amber-500"></span>
               </div>
-              <p className="text-xs font-mono font-medium text-slate-700">
+              <p className="text-xs font-mono font-medium text-slate-700 break-words">
                 const cseStudent = {'{'} course: "Polytechnic CSE", focus: "Web UI & Systems" {'}'};
               </p>
             </div>
@@ -119,7 +119,7 @@ export default function Workstation() {
               </span>
               <span className="text-xl">💡</span>
             </div>
-            <div className="bg-[#0D4843] text-emerald-300 rounded-2xl p-4 font-mono text-xs shadow-inner space-y-1">
+            <div className="bg-[#0D4843] text-emerald-300 rounded-2xl p-4 font-mono text-xs shadow-inner space-y-1 overflow-x-auto">
               <div className="text-slate-400">// App.jsx</div>
               <div><span className="text-pink-400">import</span> React <span className="text-pink-400">from</span> <span className="text-amber-200">'react'</span>;</div>
               <div><span className="text-pink-400">export default function</span> <span className="text-emerald-400">App</span>() {'{'}</div>

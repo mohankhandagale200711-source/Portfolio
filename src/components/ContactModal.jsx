@@ -22,10 +22,10 @@ export default function ContactModal({ isOpen, onClose }) {
 
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-      <div className="bg-[#F4EFEA] rounded-3xl max-w-xl w-full p-8 relative border border-[#0D4843]/20 shadow-2xl font-sans animate-in fade-in zoom-in duration-300">
+      <div className="bg-[#F4EFEA] rounded-3xl max-w-xl w-full max-h-[90vh] overflow-y-auto p-5 sm:p-8 relative border border-[#0D4843]/20 shadow-2xl font-sans animate-in fade-in zoom-in duration-300">
         <button
           onClick={onClose}
-          className="absolute top-6 right-6 w-10 h-10 rounded-full bg-[#0D4843] text-white flex items-center justify-center hover:scale-110 transition-transform font-bold"
+          className="absolute top-4 right-4 sm:top-6 sm:right-6 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#0D4843] text-white flex items-center justify-center hover:scale-110 transition-transform font-bold"
         >
           ✕
         </button>
@@ -44,10 +44,10 @@ export default function ContactModal({ isOpen, onClose }) {
           </div>
         ) : (
           <div>
-            <span className="text-xs font-bold tracking-widest text-[#0D4843]/70 uppercase">
+            <span className="text-xs font-bold tracking-widest text-[#0D4843]/70 uppercase pr-10 block">
               LET'S COLLABORATE
             </span>
-            <h3 className="text-3xl font-black font-syne text-[#0D4843] uppercase mt-1">
+            <h3 className="text-2xl sm:text-3xl font-black font-syne text-[#0D4843] uppercase mt-1 pr-10">
               SEND A REQUEST
             </h3>
             <p className="text-xs text-[#0D4843]/80 mt-2 font-medium">
